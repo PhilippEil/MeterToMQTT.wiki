@@ -16,6 +16,8 @@ The phototransistor has been fixed with hot glue within the housing.
 
 ## Config software 
 
+The configuration of the reading heads is done by editing `src/config.h` and adjusting  `SENSOR_CONFIGS` (see below).
+
 ```c++
 static const SensorConfig SENSOR_CONFIGS[] = {
    {.pin = D2, // GPIO pin of the phototransistor
