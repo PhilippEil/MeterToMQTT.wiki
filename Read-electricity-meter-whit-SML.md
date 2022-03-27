@@ -33,6 +33,7 @@ static const SensorConfig SENSOR_CONFIGS[] = {
 
 you could also define multiple SML Sensors:
 
+```c++
 static const SensorConfig SENSOR_CONFIGS[] = {
    {.pin = D2,
     .name = "Power1", 
